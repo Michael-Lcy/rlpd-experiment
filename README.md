@@ -36,3 +36,12 @@ python scripts/plot_results.py --out results/figures
 ```
 
 Run outputs default to `/mnt/jessica/rlpd/runs/<set>/<env>/<method>/seed_<n>/` (`--out_root` / `--runs` to change).
+
+## Use of LLM assistance
+
+An LLM was used to help with:
+
+- automated environment setup (`env/setup_env.sh`)
+- writing the training job scheduler (`scripts/run_queue.py`)
+- writing the JAX-related code
+- automated verification (`scripts/smoke_test.py`, `scripts/check_m1.py`)
