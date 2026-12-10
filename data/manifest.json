@@ -1,0 +1,42 @@
+{
+ "halfcheetah-expert-v0": {
+  "source_url": "http://rail.eecs.berkeley.edu/datasets/offline_rl/gym_mujoco/halfcheetah_expert.hdf5",
+  "path": "/mnt/jessica/rlpd/datasets/d4rl/halfcheetah_expert.hdf5",
+  "sha256": "1959944d9dbff4a7e7ebcd38436a1fbf1599eda4b7e1f223c6157f7504e126d8",
+  "raw_transitions": 1000000,
+  "qlearning_transitions": 998999,
+  "obs_dim": 17,
+  "action_dim": 6,
+  "reward_min": -3.094374895095825,
+  "reward_mean": 12.196694374084473,
+  "reward_max": 15.742830276489258,
+  "terminals": 1,
+  "timeouts": 1000,
+  "positive_reward_frac": 0.989359,
+  "env": {
+   "max_episode_steps": 1000,
+   "random_episode_len": 1000,
+   "final_truncated_flag": true
+  }
+ },
+ "antmaze-umaze-v2": {
+  "source_url": "http://rail.eecs.berkeley.edu/datasets/offline_rl/ant_maze_v2/Ant_maze_u-maze_noisy_multistart_False_multigoal_False_sparse_fixed.hdf5",
+  "path": "/mnt/jessica/rlpd/datasets/d4rl/Ant_maze_u-maze_noisy_multistart_False_multigoal_False_sparse_fixed.hdf5",
+  "sha256": "5ef15257771c50ef4d23c7de001750e96c8bb5d9b6a5e4a821dcfb3065fbd130",
+  "raw_transitions": 1000000,
+  "qlearning_transitions": 998573,
+  "obs_dim": 29,
+  "action_dim": 8,
+  "reward_min": 0.0,
+  "reward_mean": 0.008727,
+  "reward_max": 1.0,
+  "terminals": 8727,
+  "timeouts": 1426,
+  "positive_reward_frac": 0.008727,
+  "env": {
+   "max_episode_steps": 700,
+   "random_episode_len": 700,
+   "final_truncated_flag": true
+  }
+ }
+}
